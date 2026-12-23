@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SessionBell</title>
+<meta name="description" content="SessionBell: trading session alarms, FTMO restricted-news reminders and trade alerts for Android.">
+<style>
+  :root {
+    --bg: #0B1524; --card: #14223A; --border: #22324D; --text: #E8EEF7;
+    --muted: #9FB3CF; --gold: #F5B83D; --navy: #0F1B2D;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 16px; }
+  header { padding: 56px 0 32px; }
+  .brand { font-size: 40px; font-weight: 800; letter-spacing: -0.5px; margin: 0; }
+  .brand span { color: var(--gold); }
+  .by { color: var(--muted); margin: 4px 0 20px; }
+  .lead { font-size: 19px; max-width: 640px; margin: 0 0 28px; }
+  .btn { display: inline-block; background: var(--gold); color: var(--navy); font-weight: 700;
+    padding: 13px 24px; border-radius: 12px; text-decoration: none; margin: 0 10px 10px 0; }
+  .btn.ghost { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+  h2 { font-size: 24px; margin: 48px 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; color: var(--gold); }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .plan { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .plan ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+  .price { font-size: 28px; font-weight: 800; color: var(--text); }
+  .policy p, .policy li { color: var(--muted); }
+  .policy h3 { margin: 22px 0 6px; font-size: 17px; }
+  footer { color: var(--muted); font-size: 14px; padding: 40px 0 56px; border-top: 1px solid var(--border); margin-top: 48px; }
+  a { color: var(--gold); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 class="brand">Session<span>Bell</span></h1>
+    <p class="by">by SanyDava</p>
+    <p class="lead">Trading session alarms, FTMO restricted-news reminders and trade alerts for Android, made for XAUUSD traders.</p>
+    <a class="btn" href="https://github.com/hunterPips-Sany/SessionBell-releases/releases/latest">Download for Android</a>
+    <a class="btn ghost" href="https://www.facebook.com/share/1JkAf7fx6v/">Contact</a>
+  </header>
+
+  <h2>Features</h2>
+  <div class="grid">
+    <div class="card"><h3>Killzone alarms</h3><p>Up to three trading sessions a day, each with its own start and end time, active days and spoken warning.</p></div>
+    <div class="card"><h3>Restricted news</h3><p>Before each session you hear which high-impact USD news is restricted that day, based on the ForexFactory calendar.</p></div>
+    <div class="card"><h3>Candle close reminder</h3><p>A reminder before each 5m, 15m, 30m or 1H candle closes, only while a session is running.</p></div>
+    <div class="card"><h3>Trade monitor</h3><p>Alerts for take profit, stop loss and the break-even level. Log in with your own cTrader ID to see your positions and manage SL/TP from the app.</p></div>
+    <div class="card"><h3>Interval timer</h3><p>A repeating alarm with its own hours and days, for breaks, medicine or anything else.</p></div>
+    <div class="card"><h3>Female voice</h3><p>Every alarm can speak, with adjustable voice, speed and pitch. Works with the screen locked.</p></div>
+  </div>
+
+  <h2>Plans</h2>
+  <div class="plan">
+    <div class="card"><h3>Free</h3><div class="price">₱0</div>
+      <ul><li>Interval timer</li><li>Killzone 1 with news and candle reminders</li><li>5 trading days of every feature to try</li></ul></div>
+    <div class="card"><h3>VIP Lifetime</h3><div class="price">₱499</div>
+      <ul><li>All three killzones</li><li>Trade monitor and cTrader connection</li><li>One-time payment, all future updates</li></ul></div>
+  </div>
+
+  <section class="policy" id="privacy">
+    <h2>Privacy policy</h2>
+    <p>Last updated: 24 December 2026</p>
+    <h3>What SessionBell stores</h3>
+    <p>Your settings, alarms and trades are stored only on your own device. SessionBell has no servers and no user accounts, and it does not collect, sell or share your personal information.</p>
+    <h3>cTrader connection</h3>
+    <ul>
+      <li>Connecting to cTrader is optional. You log in on cTrader's own page with your cTrader ID; SessionBell never sees your password.</li>
+      <li>The login gives the app an access token. It is kept only on your device and is used only to connect from your device to cTrader to read prices, your account and your positions.</li>
+      <li>SessionBell changes a stop loss, take profit or position only when you press the button for it and confirm.</li>
+      <li>You can log out in the app at any time, which deletes the token from your device. You can also remove the app's access in your cTrader ID settings.</li>
+    </ul>
+    <h3>Other services the app contacts</h3>
+    <ul>
+      <li>ForexFactory calendar feed (nfs.faireconomy.media), for the news reminder.</li>
+      <li>Twelve Data, only if you enter your own API key.</li>
+      <li>GitHub, to check for and download app updates.</li>
+    </ul>
+    <p>These requests do not include your name, your cTrader account or your trades.</p>
+    <h3>Trading risk</h3>
+    <p>SessionBell is a reminder and alert tool, not financial advice. Alerts can be delayed or missed if your device is off, offline or limits background apps. Always keep your real stop loss and take profit on your trading platform.</p>
+    <h3>Contact</h3>
+    <p>Questions about this policy: <a href="https://www.facebook.com/share/1JkAf7fx6v/">SanyDava on Facebook</a>.</p>
+  </section>
+
+  <footer>© 2026 SanyDava. SessionBell is not affiliated with cTrader, Spotware or FTMO.</footer>
+</div>
+</body>
+</html>
