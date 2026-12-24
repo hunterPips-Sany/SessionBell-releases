@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SessionBell</title>
-<meta name="description" content="SessionBell: trading session alarms, FTMO restricted-news reminders and trade alerts for Android.">
+<meta name="description" content="SessionBell: trading session alarms, news reminders and trade alerts for Android, for cTrader brokers and prop firms.">
 <style>
   :root {
     --bg: #0B1524; --card: #14223A; --border: #22324D; --text: #E8EEF7;
@@ -41,7 +41,7 @@
   <header>
     <h1 class="brand">Session<span>Bell</span></h1>
     <p class="by">by SanyDava</p>
-    <p class="lead">Trading session alarms, FTMO restricted-news reminders and trade alerts for Android, made for XAUUSD traders.</p>
+    <p class="lead">Trading session alarms, news reminders and trade alerts for Android, made for XAUUSD traders on cTrader brokers and prop firms.</p>
     <a class="btn" href="https://github.com/hunterPips-Sany/SessionBell-releases/releases/latest">Download for Android</a>
     <a class="btn ghost" href="https://www.facebook.com/share/1JkAf7fx6v/">Contact</a>
   </header>
@@ -49,9 +49,9 @@
   <h2>Features</h2>
   <div class="grid">
     <div class="card"><h3>Killzone alarms</h3><p>Up to three trading sessions a day, each with its own start and end time, active days and spoken warning.</p></div>
-    <div class="card"><h3>Restricted news</h3><p>Before each session you hear which high-impact USD news is restricted that day, based on the ForexFactory calendar.</p></div>
+    <div class="card"><h3>News reminder</h3><p>Before each session you hear the high-impact USD news for that day, including FTMO restricted events, based on the ForexFactory calendar.</p></div>
     <div class="card"><h3>Candle close reminder</h3><p>A reminder before each 5m, 15m, 30m or 1H candle closes, only while a session is running.</p></div>
-    <div class="card"><h3>Trade monitor</h3><p>Alerts for take profit, stop loss and the break-even level. Log in with your own cTrader ID to see your positions and manage SL/TP from the app.</p></div>
+    <div class="card"><h3>Trade monitor</h3><p>Alerts for take profit, stop loss and the break-even level. Log in with your own cTrader ID (any cTrader broker or prop firm) to see your positions, open trades with risk-based lot size and manage SL/TP from the app.</p></div>
     <div class="card"><h3>Interval timer</h3><p>A repeating alarm with its own hours and days, for breaks, medicine or anything else.</p></div>
     <div class="card"><h3>Female voice</h3><p>Every alarm can speak, with adjustable voice, speed and pitch. Works with the screen locked.</p></div>
   </div>
@@ -73,13 +73,12 @@
     <ul>
       <li>Connecting to cTrader is optional. You log in on cTrader's own page with your cTrader ID; SessionBell never sees your password.</li>
       <li>The login gives the app an access token. It is kept only on your device and is used only to connect from your device to cTrader to read prices, your account and your positions.</li>
-      <li>SessionBell changes a stop loss, take profit or position only when you press the button for it and confirm.</li>
+      <li>SessionBell opens, changes or closes a trade only when you press the button for it and confirm.</li>
       <li>You can log out in the app at any time, which deletes the token from your device. You can also remove the app's access in your cTrader ID settings.</li>
     </ul>
     <h3>Other services the app contacts</h3>
     <ul>
       <li>ForexFactory calendar feed (nfs.faireconomy.media), for the news reminder.</li>
-      <li>Twelve Data, only if you enter your own API key.</li>
       <li>GitHub, to check for and download app updates.</li>
     </ul>
     <p>These requests do not include your name, your cTrader account or your trades.</p>
@@ -89,7 +88,7 @@
     <p>Questions about this policy: <a href="https://www.facebook.com/share/1JkAf7fx6v/">SanyDava on Facebook</a>.</p>
   </section>
 
-  <footer>© 2026 SanyDava. SessionBell is not affiliated with cTrader, Spotware or FTMO.</footer>
+  <footer>© 2026 SanyDava. SessionBell is not affiliated with cTrader, Spotware, FTMO or any broker.</footer>
 </div>
 </body>
 </html>
